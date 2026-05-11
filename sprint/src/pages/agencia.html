@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nossas Agências - Human First</title>
+    <!-- Bootstrap para layout rápido -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Seu CSS personalizado -->
+    <link rel="stylesheet" href="/src/css/agencia.css">
+</head>
+<body>
+
+    <div class="header-section text-center py-5">
+        <h1 class="display-4" style="color: #00334e; font-weight: bold;">Agências Próximas</h1>
+        <p class="lead">Encontre a unidade mais perto de você e venha tomar um café conosco.</p>
+    </div>
+
+    <div class="container mb-5">
+        <div class="row g-4" id="lista-agencias">
+            <!-- Exemplo de Agência 1 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 agency-card">
+                    <div class="card-body">
+                        <h5 class="card-title text-primary">Agência Central</h5>
+                        <p class="card-text">
+                            <strong>Endereço:</strong> Av. Paulista, 1000 - Bela Vista<br>
+                            <strong>Telefone:</strong> (11) 3214-0001<br>
+                            <strong>Horário:</strong> 09:00 às 18:00
+                        </p>
+                        <a href="https://maps.google.com" target="_blank" class="btn btn-outline-primary btn-sm">Ver no Mapa</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Repita o bloco acima para as outras agências ou use os exemplos abaixo -->
+            
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 agency-card">
+                    <div class="card-body">
+                        <h5 class="card-title text-primary">Unidade Tech Hub</h5>
+                        <p class="card-text">
+                            <strong>Endereço:</strong> Rua dos Desenvolvedores, 256 - Pinheiros<br>
+                            <strong>Telefone:</strong> (11) 3214-0002<br>
+                            <strong>Horário:</strong> 08:30 às 17:30
+                        </p>
+                        <a href="#" class="btn btn-outline-primary btn-sm">Ver no Mapa</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Adicione mais 5 blocos semelhantes aqui -->
+
+        </div>
+
+        <div class="text-center mt-5">
+            <a href="/index.html" class="btn btn-secondary">Voltar ao Início</a>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,76 @@
+body {
+    background-image: url('/src/assets/juridico.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center; /* Garante centralização horizontal também */
+    margin: 0;
+    font-family: sans-serif;
+}
+
+/* O container que envolve os links */
+.content-wrapper {
+    background: rgba(255, 255, 255, 0.9);
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+    backdrop-filter: blur(5px);
+    display: flex;
+    flex-direction: column;
+    gap: 15px; /* Espaçamento entre as linhas de botões */
+    align-items: center;
+}
+
+/* Estilo base para transformar os links em "botões" */
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    text-decoration: none; /* REMOVE O SUBLINHADO */
+    color: white;
+    background-color: #003366;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+/* Efeito de Hover (Passar o mouse) */
+.btn:hover {
+    background-color: #005f7a;
+    color: white;
+    transform: translateY(-2px); /* Efeito visual de levante */
+}
+
+/* Variações de Tamanho */
+.btn-small {
+    padding: 10px 15px;
+    font-size: 0.85rem;
+    width: auto;
+}
+
+.btn-medium {
+    padding: 15px 30px;
+    width: 100%;
+    max-width: 400px;
+}
+
+.btn-large {
+    padding: 20px 40px;
+    width: 100%;
+    max-width: 500px;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+/* Organização da primeira linha */
+.row {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    justify-content: center;
+}

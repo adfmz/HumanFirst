@@ -1,0 +1,105 @@
+body, html {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    width: 100%;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    overflow-x: hidden;
+}
+
+/* Configuração do Fundo */
+.background-container {
+    background-image: url('/src/assets/image_e971b7.png.jpg');
+    background-size: cover;
+    background-position: center left;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* Container dos links */
+.content-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 35px;
+    width: 100%;
+    max-width: 1000px;
+    margin-left: 5%; 
+}
+
+.row {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    width: 100%;
+}
+
+/* Estilização dos Links (Antigos Botões) */
+.btn {
+    background-color: #004b6b;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    
+    /* ALTERAÇÕES CRVCIAS PARA LINKS: */
+    display: flex;            /* Permite alinhar o texto internamente */
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    text-decoration: none;    /* Remove o sublinhado padrão de links */
+    box-sizing: border-box;   /* Garante que o padding não estoure o tamanho fixo */
+    padding: 15px;
+}
+
+.btn:hover {
+    background-color: #00354d;
+    color: white;             /* Garante que o texto continue branco no hover */
+    transform: translateY(-5px);
+    box-shadow: 0 15px 25px rgba(0,0,0,0.3);
+}
+
+/* Tamanhos baseados na imagem original */
+.btn-small {
+    width: 220px;
+    height: 130px;
+    font-size: 16px;
+}
+
+.btn-medium {
+    width: 500px;
+    height: 160px;
+    font-size: 20px;
+}
+
+.btn-large {
+    width: 650px;
+    height: 65px;
+    font-size: 18px;
+    border-radius: 8px;
+}
+
+/* Responsividade para telemóveis */
+@media (max-width: 768px) {
+    .row { 
+        flex-direction: column; 
+        align-items: center; 
+    }
+    .btn-small, .btn-medium, .btn-large {
+        width: 90%;
+        height: auto;
+        min-height: 80px; /* Aumentado levemente para melhor toque no celular */
+        padding: 20px;
+    }
+    .content-wrapper { 
+        margin-left: 0; 
+    }
+}

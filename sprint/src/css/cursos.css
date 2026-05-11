@@ -1,0 +1,64 @@
+body {
+    background-color: #f0f4f7;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.course-header {
+    background-color: #ffffff;
+    border-bottom: 3px solid #004b6b;
+}
+
+.course-card {
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease;
+    overflow: hidden; /* Garante que o badge não saia do card */
+}
+
+.course-card:hover {
+    transform: translateY(-10px);
+}
+
+.card-badge {
+    padding: 8px;
+    font-size: 0.85rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    text-align: center;
+    letter-spacing: 1px;
+}
+
+.card-body {
+    padding: 2.5rem 1.5rem;
+}
+
+.card-title {
+    color: #00334e;
+    margin-bottom: 1.5rem;
+}
+
+.btn-course {
+    background-color: #004b6b;
+    color: white;
+    border-radius: 8px;
+    padding: 10px 25px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    display: inline-block;
+    margin-top: 15px;
+}
+
+.btn-course:hover {
+    background-color: #002b3d;
+    color: white;
+    box-shadow: 0 5px 15px rgba(0,75,107,0.3);
+}
+
+/* Ajustes Mobile */
+@media (max-width: 768px) {
+    .course-header h1 {
+        font-size: 1.8rem;
+    }
+}
